@@ -1,1 +1,80 @@
 This is my personal GitHub Pages site.
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trần Đức Tiến — Creative Portfolio</title>
+
+    <style>
+        :root {
+            --bg: #0b0b0d;
+            --white: #f7f7f5;
+            --orange: #ff793f;
+            --gray: #a8a8b0;
+            --border: rgba(255, 255, 255, .13);
+            --ease: cubic-bezier(.22, 1, .36, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--white);
+            font-family: 'Be Vietnam Pro', sans-serif;
+            overflow-x: hidden;
+        }
+
+        ::selection {
+            background: var(--orange);
+            color: var(--bg);
+        }
+
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #101010;
+        }
+
+
+        ::-webkit-scrollbar-thumb {
+            background: #ff793f;
+            border-radius: 10px;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button {
+            font: inherit;
+            color: inherit;
+            border: none;
+            background: none;
+            cursor: pointer;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        a:focus-visible,
+        button:focus-visible {
+            outline: 3px solid var(--orange);
+            outline-offset: 6px;
+        }
