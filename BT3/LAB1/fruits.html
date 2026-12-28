@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple fruit gallery made with HTML and PNG images.">
+  <title>Fruits</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 28px 18px 48px;
+      background: #fff;
+      color: #111;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    main {
+      width: min(100%, 760px);
+      margin: 0 auto;
+    }
+
+    h1 {
+      margin: 0 0 22px;
+      font-size: 2.25rem;
+      line-height: 1.15;
+      font-weight: 700;
+    }
+
+    .fruit-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: clamp(8px, 2.2vw, 24px);
+      margin: 0 0 12px;
+      padding: 0;
+    }
+
+    .fruit-row img {
+      display: block;
+      width: clamp(58px, 14vw, 112px);
+      height: clamp(58px, 14vw, 112px);
+      object-fit: contain;
+      flex: 0 1 112px;
+      transition: transform 180ms ease;
+    }
+
+    .fruit-row img:hover {
+      transform: translateY(-5px) scale(1.06);
+    }
+
+    @media (max-width: 420px) {
+      body {
+        padding: 22px 12px 36px;
+      }
+
+      h1 {
+        font-size: 1.9rem;
+      }
+
+      .fruit-row {
+        gap: 4px;
+        margin-bottom: 9px;
+      }
+
+      .fruit-row img {
+        width: 18vw;
+        height: 18vw;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .fruit-row img {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>Fruits</h1>
+    <p class="fruit-row">
+      <img src="banana.png" alt="Yellow bananas" width="112" height="112">
+      <img src="orange.png" alt="Orange slice" width="112" height="112">
+      <img src="kiwi.png" alt="Kiwi fruit cross-section" width="112" height="112">
+      <img src="kiwi.png" alt="Kiwi fruit cross-section" width="112" height="112">
+      <img src="apple.png" alt="Red apple" width="112" height="112">
+    </p>
+    <p class="fruit-row">
+      <img src="apple.png" alt="Red apple" width="112" height="112">
+      <img src="apple.png" alt="Red apple" width="112" height="112">
+      <img src="banana.png" alt="Yellow bananas" width="112" height="112">
+      <img src="kiwi.png" alt="Kiwi fruit cross-section" width="112" height="112">
+      <img src="orange.png" alt="Orange slice" width="112" height="112">
+    </p>
+    <p class="fruit-row">
+      <img src="orange.png" alt="Orange slice" width="112" height="112">
+      <img src="banana.png" alt="Yellow bananas" width="112" height="112">
+      <img src="orange.png" alt="Orange slice" width="112" height="112">
+      <img src="orange.png" alt="Orange slice" width="112" height="112">
+      <img src="apple.png" alt="Red apple" width="112" height="112">
+    </p>
+  </main>
+</body>
+
+</html>
