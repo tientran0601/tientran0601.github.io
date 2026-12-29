@@ -5,6 +5,7 @@ Bài tập thực hành bổ sung – Session 3.
 ## Danh sách file
 - `index.html`: Trang menu để mở nhanh 4 bài.
 - `CharacterEntities.html`: HTML Character Entities – Hình 3.7.
+- `FormattingText.html`: Formatting Text – Hình 3.8.
 
 ## Cách chạy
 1. Mở thư mục `LAB2` bằng Visual Studio Code.

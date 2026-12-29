@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Text Formatting</title>
+  <style>
+    body { font-family: 'Times New Roman', serif; background: #fff; margin: 30px; }
+    .page { width: min(100%, 500px); min-height: 420px; margin: 0 auto; padding: 16px 12px; border: 5px solid #d97870; border-radius: 5px; box-shadow: 4px 4px 0 #888; }
+    h2 { text-align: center; color: #20d6d6; margin: 0 0 22px; }
+    p { margin: 12px 0; }
+    .label { color: #1647a5; text-decoration: underline; font-weight: bold; }
+    .chemical { color: #b33ab8; }
+    .math { color: #c33ab8; }
+    pre { margin: 12px 0 0; white-space: pre-wrap; font-family: 'Courier New', monospace; font-size: 13px; line-height: 1.35; }
+    .code-red { color: #c33; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h2>Text Formatting</h2>
+    <p><span class="label">Chemical:</span> <i>Acid Sulfuric:</i> <span class="chemical">H<sub>2</sub>SO<sub>4</sub></span></p>
+    <p><span class="label">Mathematical:</span> <i>Equation:</i> <span class="math">ax<sup>2</sup> + bx + c = 0</span></p>
+    <p><span class="label">Technical:</span> <span class="code-red">Print result:</span></p>
+    <pre><span class="code-red">int</span> num, res;
+printf("------TEST THE NUMBER IS EVEN OR ODD------");
+printf("\nEnter a number :");
+scanf("%d", &amp;num);
+res = num % 2;
+<span class="code-red">if</span> (res == 0)
+    printf("The number is Even");
+<span class="code-red">else</span>
+    printf("The number is Odd");</pre>
+  </div>
+</body>
+</html>
