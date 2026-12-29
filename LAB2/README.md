@@ -6,6 +6,8 @@ Bài tập thực hành bổ sung – Session 3.
 - `index.html`: Trang menu để mở nhanh 4 bài.
 - `CharacterEntities.html`: HTML Character Entities – Hình 3.7.
 - `FormattingText.html`: Formatting Text – Hình 3.8.
+- `TextFormatting.html`: Text Formatting – Hình 3.9.
+- `Marquee.html`: Marquee – Hình 3.10.
 
 ## Cách chạy
 1. Mở thư mục `LAB2` bằng Visual Studio Code.
