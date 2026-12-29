@@ -3,6 +3,7 @@
 Bài tập thực hành bổ sung – Session 3.
 
 ## Danh sách file
+- `index.html`: Trang menu để mở nhanh 4 bài.
 
 ## Cách chạy
 1. Mở thư mục `LAB2` bằng Visual Studio Code.
